@@ -1,3 +1,9 @@
+## 0.2.2
+
+### Changed
+- Migrated Android build to the Kotlin DSL (`build.gradle.kts`) and built-in Kotlin, removing the `kotlin-android` plugin to avoid the Kotlin Gradle Plugin warning with AGP 9
+- Set minimum Flutter SDK to `3.44.0`
+
 ## 0.2.1
 Updated compileSdkVersion to 36 in android/build.gradle
 
